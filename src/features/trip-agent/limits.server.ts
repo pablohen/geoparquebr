@@ -95,8 +95,7 @@ async function bump(id: string, expiresAt: Date): Promise<number> {
 }
 
 export type LimitResult =
-	| { ok: true }
-	| { ok: false; reason: "visitor" | "daily" };
+	{ ok: true } | { ok: false; reason: "visitor" | "daily" };
 
 /**
  * Counts one message from `ip` and says whether it is within today's limits.
